@@ -11,19 +11,18 @@
 
 ### dni/byi  ☆
 - tadc fans iwc u guys are genuinely on the thinnest ice. as long as u dont make hating characters your entire personality and respect she/her jax, im okay with interacting with u 
-- dont start stuff with me about vas/gooseworx/finale/jax anything along those lines. im not wasting my time defending myself against random ponytown bums ill never interact with. im not going to argue with people who will only hear what they want to hear and that does NOT mean i am defending any of them or agreeing with them. just block me if u dont like tadc instead of picking fights purely for the sake of proving your self-righteousness to make yourself feel better. find an offline hobby.
+- dont start stuff with me about vas/gooseworx/finale/jax anything along those lines. im not wasting my time defending myself against random ponytown bums ill never interact with. i do not care to argue with people who will twist your words and only hear what they want to hear and that does NOT mean i support the cast. just block me like a normal adult if u dont like tadc instead of picking fights purely for the sake of proving your self-righteousness to make yourself feel better. we literally do not know each other for it to matter. moving on
 - please dont be graphic with gore or ask first cuz it is rlly situational some things make me queasy and some things dont
-- persona fandom iwec cuz im scared of persona fans im not already familiar with on ponytown specifically. theres a crowd of unsavory people i absolutely do not want to get reinvolved with and that includes people who associate with them.
+- persona fandom im really wary of cuz theres a crowd of unsavory people i absolutely do not want to get reinvolved with and that includes people who associate with them. im not looking to turn ppl against them but just a warning for if im a little stand offish
 - dont roleplay in a serious manner with me pls i will likely ignore or hide u if u keep pushing it i dont like rping
 - if i am on safe server im not accepting friend reqs unless ik ur 18+ (unless i alr know u)
 
 ### other  ☆
-- ik im awkward but i luv when ppl who share interests sit with me so dont be scared unless ur scared of awkward silence
 - i block/hide freely because i dont have a lot of patience with people that annoy me and i will block if u stand on me too long
 - pls ask to take inspo from my ponies multiple ppl have pretended to be me so id rather know
 - [guestbook](https://furretkechi.123guestbook.com) is dead but the hate msg on it is funny so im keeping it on my github
 - im at spawn 99.5% of the time (18+)
-- whisper me if i dont answer im offtab a lot + i likely will take a long time to respond
+- whisper me if i dont answer im offtab a lot + i likely will take a long time to respond (sometimes i have whispers off because theres a ton of bums who ask for supporter perks so in that case maybe leave me smth on strawpage 😭)
 
 ![cd](https://github.com/user-attachments/assets/d46bc875-a837-44cf-b8ae-7ea49b3dbf43)
 <br></br>
