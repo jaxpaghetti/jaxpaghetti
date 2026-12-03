@@ -11,7 +11,7 @@
 
 ### dni/byi  ☆
 - tadc fans iwc u guys are genuinely on the thinnest ice. as long as u dont make hating characters your entire personality and respect she/her jax, im okay with interacting with u 
-- dont start stuff with me about vas/gooseworx/finale/jax anything along those lines. im not wasting my time defending myself against random ponytown bums ill never interact with. i do not care to argue with people who will twist your words and only hear what they want to hear and that does NOT mean i support the cast. just block me like a normal adult if u dont like tadc instead of picking fights purely for the sake of proving your self-righteousness to make yourself feel better. we literally do not know each other for it to matter. moving on
+- dont start stuff with me ab tadc in general i dont really care about what random pt ppl im never going to talk to have to say tbh
 - please dont be graphic with gore or ask first cuz it is rlly situational some things make me queasy and some things dont
 - persona fandom im really wary of cuz theres a crowd of unsavory people i absolutely do not want to get reinvolved with and that includes people who associate with them. im not looking to turn ppl against them but just a warning for if im a little stand offish
 - dont roleplay in a serious manner with me pls i will likely ignore or hide u if u keep pushing it i dont like rping
